@@ -1,0 +1,47 @@
+node_modules/
+.env
+combines.log
+
+
+
+
+
+
+
+
+
+# ORM -> ORM Stands for Object Relational Mapping
+# ORM is generally for SQL Database
+
+
+# For example: You have to create table products
+# CREATE TABLE products ( 
+# id BIGINT AUTO_INCREMENT PRIMARY KEY,
+# product_id VARCHAR(50) NOT NULL UNIQUE,
+# product_name VARCHAR(100) DEFAULT NULL,
+# product_desc TEXT,
+# price DECIMAL(10, 2) NOT NULL,
+# stock_quantity INT DEFAULT 0
+# );
+
+# INSERT INTO products (product_id, product_name, product_desc, price, stock_quantity) VALUES 
+# ('PROD-001', 'Laptop', '15-inch business laptop', 75000.00, 10),
+# ('PROD-001', 'Wireless Mouse', 'Bluetooth mouse', 1200.00, 50),
+# ('PROD-001', 'Keyboard', 'Mechanical keyboard', 3500.00, 25);
+
+# SELECT * FROM products;
+
+# All of these are Raw MySQL Query, Its not Object Oriented.
+
+# ORM actually acts as a bridge between SQL Syntax and Object Oriented Syntax and provides an interface using which we can write Object Oriented Code which will internally automactically converted into SQL Based Code.
+
+# products.create(); // Object Oriented Syntax
+# products.findAll(); // Object Oriented Syntax
+
+# There are multiple ORM:
+# Sequelize -> we are going to use
+# Mongoose -> ORM for mongodb
+
+
+# ODM -> ODM Stands for Object Document Mapping
+# ORM is generally for NoSQL Database
